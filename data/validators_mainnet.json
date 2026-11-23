@@ -23,10 +23,12 @@
     "statesync_peer": "g10379t7pcgflvue6peautcvfnx5vrxnspz7azhv@116.202.156.139:26746",
     "tools_url": {
       "GnoDuty": "https://github.com/AviaOne/GnoDuty",
+      "GnoVisor": "https://github.com/AviaOne/gnovisor",
       "Tenderseed": "https://github.com/AviaOne/tenderseed"
     },
     "tools_desc": {
-      "GnoDuty": "Real-time Gnoland (TM2) validator monitor, hard fork of Tenderduty adapted for Gnoland. Includes fix for false jailed alerts caused by RPC timeouts.",
+      "GnoDuty": "Real-time Gnoland (TM2) validator monitor, hard fork of Tenderduty adapted for Gnoland. Live status dashboard at gnoduty.aviaone.com. Includes fix for false jailed alerts caused by RPC timeouts.",
+      "GnoVisor": "Cosmovisor equivalent for gno.land. Handles chain upgrades automatically: prepares the new binary, backs up the node, switches and restarts — no manual intervention required. Already used in production for mainnet v1.7.1 and v1.8.0 upgrades.",
       "Tenderseed": "Tenderseed v3.0.0 — single binary seed node for Cosmos (TM1) and gno.land (TM2). Maintained by AviaOne, includes the first seed implementation for gno.land merged in pearl-1 via PR #6023."
     }
   },
@@ -54,6 +56,12 @@
     "rpc": "https://gnoland-mainnet-rpc.corenodehq.xyz",
     "snapshot": "https://files.corenodehq.xyz/gnoland/snapshot/",
     "statesync_rpc": "https://gnoland-mainnet-rpc.corenodehq.xyz",
+    "tools_url": {
+      "Alarm Bot": "https://t.me/corenodemasterbot"
+    },
+    "tools_desc": {
+      "Alarm Bot": "Telegram bot for Gnoland Mainnet validator alerts and monitoring notifications."
+    },
     "snapshot_check": {
       "kind": "always_ok",
       "note": "Real directory listing (Caddy file server) but the filename embeds date+height (gnoland_<YYYYMMDD-HHMM>_<height>.tar.lz4) with no stable/latest symlink and no JSON manifest, so it can't be resolved automatically; last manually verified 2026-09-30 (1.5GB, height 448617, generated 10:00 UTC)."
@@ -62,7 +70,7 @@
   {
     "name": "Indonode",
     "webservices": "",
-    "x": "https://x.com/Fluxen_ops",
+    "x": "Fluxen_ops",
     "validatorlogo": "indonode.jpg",
     "explorer": "https://explorer.indonode.net/gnolandmainnet"
   },
@@ -78,8 +86,6 @@
     "genesis": "https://server-8.itrocket.net/mainnet/gnoland/genesis.json",
     "statesync_rpc": "https://gnoland-mainnet-rpc.itrocket.net",
     "statesync_peer": "g1psn7pm44hgewvwe7lgeqkszg98lvfseaz0s8m3@gnoland-mainnet-peer.itrocket.net:19656",
-    "tools_url": {},
-    "tools_desc": {},
     "content": {
       "Installation Guide": "https://itrocket.net/services/mainnet/gnoland/"
     },
@@ -148,10 +154,65 @@
       "date_key": "generatedAt"
     }
   },
-   {
+  {
+    "name": "Apollo",
+    "webservices": "https://apollo-validator.eu/networks/gnoland/",
+    "x": "petr_zelivsky",
+    "validatorlogo": "apollo.jpg",
+    "rpc": "https://rpc.apollo-validator.eu/gnoland/",
+    "snapshot": "https://snapshots.apollo-validator.eu/gnoland/",
+    "peers": "https://snapshots.apollo-validator.eu/gnoland/peers.html",
+    "tools_url": {
+      "Validator Monitor Bot": "https://t.me/gnoland_monitor_apollo_bot"
+    },
+    "tools_desc": {
+      "Validator Monitor Bot": "Telegram bot for real-time Gnoland Mainnet validator monitoring and alerts."
+    },
+    "content": {
+      "Installation Guide": "https://github.com/Zelivsky/gnoland-mainnet-services/blob/main/guide.md"
+    }
+  },
+  {
+    "name": "KonsorTech",
+    "webservices": "https://explorer.konsortech.xyz/gnoland/",
+    "x": "",
+    "validatorlogo": "konsortech.jpg",
+    "explorer": "https://explorer.konsortech.xyz/gnoland/",
+    "rpc": "https://mainnet-gnoland-rpc.konsortech.xyz/",
+    "tools_url": {},
+    "tools_desc": {}
+  },
+  {
+    "name": "Oneiric Stake",
+    "webservices": "https://gno-dashboard.oneiricts.com/",
+    "x": "",
+    "validatorlogo": "oneiricstake.jpg",
+    "rpc": "https://gno-rpc.oneiricts.com:8445/",
+    "snapshot": "https://gno-snapshot.oneiricts.com/snapshots/",
+    "tools_url": {
+      "Validator Dashboard": "https://gno-dashboard.oneiricts.com/"
+    },
+    "tools_desc": {
+      "Validator Dashboard": "Live consensus set, price feed, and network health dashboard for Gnoland Mainnet. Snapshots refreshed every 6 hours."
+    }
+  },
+  {
+    "name": "OwlStake",
+    "webservices": "https://owlstake.com/",
+    "x": "owlstake",
+    "validatorlogo": "owlstake.jpg",
+    "explorer": "https://gnoland-explorer.owlstake.com/",
+    "tools_url": {
+      "OwlStake Explorer": "https://gnoland-explorer.owlstake.com/"
+    },
+    "tools_desc": {
+      "OwlStake Explorer": "Full chain explorer for Gnoland Mainnet with whale tracking (large GNOT and token transfers flagged in real time), token explorer (every token with holders and flow), NFT explorer (collections, mints, trades), and full coverage of blocks, transactions, accounts, realms, and validators."
+    }
+  },
+  {
     "name": "Cumulo",
     "x": "Cumulo_pro",
-    "webservices": "https://cumulo.pro/services/gnoland_testnet/",
+    "webservices": "https://cumulo.pro/services/gnoland/",
     "validatorlogo": "cumulo.jpg",
     "rpc": "https://gno.rpc.cumulo.me",
     "snapshot": "https://cumulo.pro/services/gnoland/snapshot",
