@@ -1,4 +1,10 @@
 [
+    {
+    "name": "Gno.land (official)",
+    "webservices": "https://gno.land",
+    "validatorlogo": "gnoland.png",
+    "rpc": "https://rpc.gno.land"
+  },
   {
     "name": "Tanjira",
     "webservices": "https://gnopulse.xyz/",
