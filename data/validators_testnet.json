@@ -1,4 +1,10 @@
 [
+    {
+    "name": "Gno.land (official)",
+    "webservices": "https://gno.land",
+    "validatorlogo": "gnoland.png",
+    "rpc": "https://rpc.onyx.testnets.gno.land"
+  },
   {
     "name": "ITRocket",
     "webservices": "https://itrocket.net/services/testnet/gnoland/",
