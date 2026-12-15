@@ -227,6 +227,15 @@
       "Enchanted Tenderduty": "Forked and extended Tenderduty monitor with native gno.land support, allowing simultaneous monitoring of Cosmos and Gnoland nodes from a single binary. Adds Pushover as an alert sink for Do Not Disturb-bypassing mobile alerts."
     }
   },
+     {
+    "name": "NodesHub",
+    "webservices": "https://services.nodeshub.net/",
+    "x": "Nodes_Hub",
+    "validatorlogo": "nodeshub.jpg",
+    "rpc": "https://gnoland.rpc.nodeshub.online/",
+    "tools_url": {},
+    "tools_desc": {}
+  },
   {
     "name": "Cumulo",
     "x": "Cumulo_pro",
