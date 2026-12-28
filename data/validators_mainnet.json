@@ -202,7 +202,6 @@
     "x": "",
     "validatorlogo": "oneiricstake.jpg",
     "explorer": "https://gnoland-explorer.oneiricstake.com/",
-    "rpc": "https://gnoland-rpc.oneiricstake.com/",
     "archive_rpc": "https://gnoland-rpc.oneiricstake.com/",
     "snapshot": "https://oneiricstake.com/services/snapshots/"
   },
