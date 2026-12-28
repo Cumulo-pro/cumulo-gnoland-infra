@@ -196,19 +196,15 @@
     "tools_url": {},
     "tools_desc": {}
   },
-  {
+    {
     "name": "Oneiric Stake",
-    "webservices": "https://gno-dashboard.oneiricts.com/",
+    "webservices": "https://oneiricstake.com/services/snapshots/",
     "x": "",
     "validatorlogo": "oneiricstake.jpg",
-    "rpc": "https://gno-rpc.oneiricts.com:8445/",
-    "snapshot": "https://gno-snapshot.oneiricts.com/snapshots/",
-    "tools_url": {
-      "Validator Dashboard": "https://gno-dashboard.oneiricts.com/"
-    },
-    "tools_desc": {
-      "Validator Dashboard": "Live consensus set, price feed, and network health dashboard for Gnoland Mainnet. Snapshots refreshed every 6 hours."
-    }
+    "explorer": "https://gnoland-explorer.oneiricstake.com/",
+    "rpc": "https://gnoland-rpc.oneiricstake.com/",
+    "archive_rpc": "https://gnoland-rpc.oneiricstake.com/",
+    "snapshot": "https://oneiricstake.com/services/snapshots/"
   },
   {
     "name": "OwlStake",
