@@ -5,12 +5,14 @@
     "validatorlogo": "gnoland.png",
     "rpc": "https://rpc.gno.land"
   },
-  {
+    {
     "name": "Tanjira",
-    "webservices": "https://gnopulse.xyz/",
+    "webservices": "https://gnopulse.xyz/#/services",
     "x": "",
     "validatorlogo": "tanjira.jpg",
     "explorer": "https://gnopulse.xyz/#/overview",
+    "rpc": "https://rpc.gnopulse.xyz/",
+    "snapshot": "https://snapshots.gnopulse.xyz/",
     "tools_url": {
       "GnoPulse Explorer": "https://gnopulse.xyz/#/overview"
     },
